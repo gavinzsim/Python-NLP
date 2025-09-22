@@ -1,0 +1,2101 @@
+Entity,Label
+Frankenstein,PERSON
+the United States,GPE
+the Project Gutenberg License,ORG
+the United States,GPE
+Frankenstein,PERSON
+Mary Wollstonecraft Shelley,PERSON
+"October 1, 1993",DATE
+84,MONEY
+"November 5, 2024",DATE
+English,LANGUAGE
+Judith Boss,PERSON
+Christy Phillips,PERSON
+Lynn Hanninen,PERSON
+David Meltzer,PERSON
+Al Haines,PERSON
+Menno de Leeuw,ORG
+Frankenstein,PERSON
+Modern Prometheus,LOC
+Mary Wollstonecraft,PERSON
+Godwin,PERSON
+"Letter 1
+
+ Letter 2
+
+ Letter 3
+
+ Letter 4
+
+ ",LAW
+"Chapter 1
+
+ ",LAW
+"Chapter 2
+
+ Chapter 3
+
+ Chapter 4
+
+ Chapter 5
+
+ Chapter 6
+
+ Chapter 7
+
+ Chapter 8",LAW
+"Chapter 9
+
+ Chapter 10",LAW
+Chapter 11,LAW
+Chapter 12,LAW
+Chapter 13,LAW
+Chapter 14,LAW
+Chapter 15,LAW
+Chapter 16,LAW
+Chapter 17,LAW
+Chapter 18,LAW
+Chapter 19,LAW
+Chapter 20,LAW
+Chapter 21,LAW
+Chapter 22,LAW
+Chapter 23,LAW
+"Chapter 24
+
+
+
+
+
+
+
+
+
+Letter 1",LAW
+Saville,PERSON
+England,GPE
+St. Petersburgh,GPE
+Dec. 11th,DATE
+17—.,CARDINAL
+yesterday,DATE
+first,ORDINAL
+London,GPE
+Petersburgh,PERSON
+Margaret,PERSON
+a thousand,CARDINAL
+early years,DATE
+the North Pacific Ocean,LOC
+Uncle Thomas,PERSON
+first,ORDINAL
+one year,DATE
+Shakespeare,PERSON
+Six years,DATE
+the hour,TIME
+the North Sea,LOC
+the day,DATE
+Greenland,GPE
+second,ORDINAL
+Margaret,PERSON
+Russia,GPE
+English,LANGUAGE
+hours,TIME
+St. Petersburgh,LOC
+Archangel,PERSON
+three weeks,DATE
+the month of June,DATE
+Farewell,PERSON
+Margaret,PERSON
+"R. Walton
+
+
+
+
+
+
+
+
+
+Letter",PERSON
+Saville,PERSON
+England,GPE
+Archangel,PERSON
+28th March,DATE
+17—.,CARDINAL
+second,ORDINAL
+Margaret,PERSON
+the first fourteen years,DATE
+Uncle,PERSON
+fifteen,CARDINAL
+Archangel,GPE
+first,ORDINAL
+years,DATE
+first,ORDINAL
+Some years ago,DATE
+Russian,NORP
+the spring,DATE
+early season,DATE
+half,CARDINAL
+half,CARDINAL
+Africa,LOC
+America,GPE
+"Robert Walton
+
+
+
+
+
+
+
+
+
+Letter",PERSON
+Saville,PERSON
+England,GPE
+July 7th,DATE
+17—.,CARDINAL
+England,GPE
+Archangel,GPE
+many years,DATE
+England,GPE
+One,CARDINAL
+two,CARDINAL
+Adieu,PERSON
+Margaret,PERSON
+Saville,PERSON
+England,GPE
+August 5th,DATE
+17—.,CARDINAL
+Last Monday,DATE
+(July 31st,DATE
+About two,CARDINAL
+half a mile,QUANTITY
+many hundred miles,QUANTITY
+About two hours,TIME
+"the
+
+morning",TIME
+a few hours,TIME
+the morning,TIME
+the night,TIME
+Only one,CARDINAL
+European,NORP
+English,LANGUAGE
+Margaret,PERSON
+Two days,DATE
+thousand,CARDINAL
+the day,DATE
+midnight,TIME
+his better days,DATE
+one,CARDINAL
+Margaret,PERSON
+August 13th,DATE
+17—.,CARDINAL
+every day,DATE
+every minute,TIME
+One,CARDINAL
+first,ORDINAL
+many hours,TIME
+earlier years,DATE
+half,CARDINAL
+August 19th,DATE
+17—.,CARDINAL
+Yesterday,DATE
+"Captain
+
+Walton",ORG
+one,CARDINAL
+one,CARDINAL
+the next day,DATE
+every night,TIME
+some future day,DATE
+"Chapter 1
+
+
+
+
+
+",LAW
+Genevese,NORP
+many years,DATE
+days,DATE
+One,CARDINAL
+Beaufort,GPE
+Lucerne,GPE
+Beaufort,GPE
+Beaufort,GPE
+"ten
+
+months",DATE
+Beaufort,GPE
+some months,DATE
+three months,DATE
+Caroline Beaufort,ORG
+Several months,DATE
+the tenth month,DATE
+Beaufort,GPE
+Geneva,GPE
+Two years,DATE
+Caroline,PERSON
+one,CARDINAL
+two years,DATE
+Italy,GPE
+Italy,GPE
+Germany,GPE
+France,GPE
+Naples,GPE
+several years,DATE
+first,ORDINAL
+one,CARDINAL
+"about five
+
+years old",DATE
+Italy,GPE
+a week,DATE
+the Lake of Como,LOC
+one,CARDINAL
+half,CARDINAL
+One day,DATE
+Milan,GPE
+five,CARDINAL
+four,CARDINAL
+Milanese,NORP
+German,NORP
+Italians,NORP
+Italy,GPE
+Austria,GPE
+Milan,GPE
+Providence,GPE
+Elizabeth Lavenza,PERSON
+Elizabeth,PERSON
+the evening,TIME
+tomorrow,DATE
+morrow,DATE
+Elizabeth,PERSON
+Elizabeth,PERSON
+"Chapter 2
+
+
+
+
+
+",LAW
+Elizabeth,PERSON
+Swiss,NORP
+winter,DATE
+Alpine,PERSON
+second,ORDINAL
+seven years,DATE
+Geneva,GPE
+Belrive,NORP
+one,CARDINAL
+"Henry
+
+Clerval",PERSON
+Geneva,GPE
+the Round Table of King Arthur,ORG
+Clerval,PERSON
+Elizabeth,PERSON
+Clerval,PERSON
+Clerval,PERSON
+early days,DATE
+thirteen years of age,DATE
+Thonon,GPE
+Cornelius Agrippa,PERSON
+Cornelius Agrippa,PERSON
+Victor,PERSON
+Agrippa,PERSON
+Agrippa,PERSON
+first,ORDINAL
+Paracelsus,PERSON
+Albertus,NORP
+Isaac Newton,PERSON
+Nature,WORK_OF_ART
+tertiary,ORDINAL
+"the eighteenth
+
+century",DATE
+Geneva,GPE
+a thousand,CARDINAL
+about fifteen years old,DATE
+Belrive,NORP
+Jura,GPE
+about twenty yards,QUANTITY
+the next morning,TIME
+Cornelius Agrippa,PERSON
+Paracelsus,PERSON
+one,CARDINAL
+"Chapter 3
+
+
+
+
+
+",LAW
+the university of Ingolstadt,ORG
+Geneva,GPE
+an early date,DATE
+the day,DATE
+first,ORDINAL
+Elizabeth,PERSON
+first,ORDINAL
+Elizabeth,PERSON
+the third day,DATE
+Elizabeth,PERSON
+Elizabeth,PERSON
+the first days,DATE
+Ingolstadt,ORG
+Elizabeth,PERSON
+"the last
+
+evening",TIME
+Henry,PERSON
+morning,TIME
+Clerval,PERSON
+Elizabeth,PERSON
+Elizabeth,PERSON
+Clerval,PERSON
+one,CARDINAL
+Ingolstadt,ORG
+the evening,TIME
+the Angel of Destruction,FAC
+first,ORDINAL
+M. Krempe,GPE
+Every minute,TIME
+M. Krempe,PERSON
+a thousand years old,DATE
+Albertus Magnus,LOC
+Paracelsus,PERSON
+M. Waldman,PERSON
+the alternate days,DATE
+M. Krempe,PERSON
+early years,DATE
+first,ORDINAL
+Ingolstadt,ORG
+M. Krempe,GPE
+"M.
+
+Waldman",ORG
+M. Waldman,PERSON
+about fifty years of age,DATE
+grey hairs,ORG
+one,CARDINAL
+one,CARDINAL
+chord,PERSON
+one,CARDINAL
+one,CARDINAL
+Frankenstein,PERSON
+that night,TIME
+the morning’s dawn,TIME
+the same day,DATE
+M. Waldman,PERSON
+"Cornelius
+
+Agrippa",ORG
+Paracelsus,PERSON
+M. Krempe,GPE
+M. Waldman,PERSON
+Chapter 4,LAW
+this day,DATE
+M. Krempe,GPE
+M. Waldman,PERSON
+a thousand,CARDINAL
+first,ORDINAL
+morning,TIME
+Krempe,PERSON
+Cornelius Agrippa,PERSON
+M. Waldman,PERSON
+Two years,DATE
+Geneva,GPE
+one,CARDINAL
+one,CARDINAL
+"the end of two
+
+years",DATE
+Ingolstadt,ORG
+One,CARDINAL
+days,DATE
+nights,TIME
+days,DATE
+nights,TIME
+first,ORDINAL
+Arabian,NORP
+one,CARDINAL
+first,ORDINAL
+one,CARDINAL
+first,ORDINAL
+every day,DATE
+first,ORDINAL
+about eight feet,QUANTITY
+some months,DATE
+first,ORDINAL
+first,ORDINAL
+next day,DATE
+the next hour,TIME
+One,CARDINAL
+midnight,TIME
+one,CARDINAL
+The summer months,DATE
+one,CARDINAL
+so many miles,QUANTITY
+Greece,GPE
+Cæsar,ORG
+America,GPE
+Mexico,GPE
+Peru,GPE
+summer,DATE
+that year,DATE
+Chapter 5,LAW
+a dreary night,TIME
+November,DATE
+one,CARDINAL
+nearly two years,DATE
+Elizabeth,PERSON
+Ingolstadt,GPE
+first,ORDINAL
+Dante,PERSON
+Morning,TIME
+Ingolstadt,GPE
+the sixth hour,TIME
+that night,TIME
+Doth,ORG
+Doth,ORG
+Coleridge,ORG
+some minutes,TIME
+Swiss,NORP
+Henry Clerval,PERSON
+Frankenstein,PERSON
+Clerval,PERSON
+Elizabeth,PERSON
+first,ORDINAL
+many months,DATE
+Ingolstadt,GPE
+Dutch,NORP
+The Vicar of Wakefield,GPE
+ten thousand,CARDINAL
+Greek,NORP
+Greek,NORP
+Elizabeth,PERSON
+Frankenstein,PERSON
+one,CARDINAL
+the preceding night,TIME
+Henry,PERSON
+a few minutes,TIME
+Clerval,PERSON
+Clerval,PERSON
+first,ORDINAL
+Victor,PERSON
+several months,DATE
+Henry,PERSON
+Elizabeth,PERSON
+Henry,PERSON
+first,ORDINAL
+first,ORDINAL
+spring,DATE
+Dearest Clerval,PERSON
+winter,DATE
+one,CARDINAL
+One,CARDINAL
+Clerval,PERSON
+Henry,PERSON
+first,ORDINAL
+some days,DATE
+"Chapter 6
+
+
+
+
+
+",LAW
+Clerval,PERSON
+Elizabeth,PERSON
+Cousin,GPE
+Henry,PERSON
+one,CARDINAL
+Victor,PERSON
+Ingolstadt,ORG
+Clerval,PERSON
+Ernest,PERSON
+sixteen,DATE
+Swiss,NORP
+Ernest,PERSON
+one,CARDINAL
+Justine Moritz,PERSON
+Moritz,ORG
+four,CARDINAL
+Justine,PERSON
+third,ORDINAL
+M. Moritz,PERSON
+Justine,PERSON
+twelve years of age,DATE
+republican,NORP
+Geneva,GPE
+France,GPE
+England,GPE
+Justine,PERSON
+Justine,PERSON
+one,CARDINAL
+Justine,GPE
+Ariosto,NORP
+Angelica,GPE
+first,ORDINAL
+Justine,PERSON
+Justine,PERSON
+Justine,PERSON
+One,CARDINAL
+a Roman,NORP
+a few months,DATE
+Ingolstadt,GPE
+Justine,PERSON
+Justine,PERSON
+Madame Moritz,ORG
+first,ORDINAL
+first,ORDINAL
+this last winter,DATE
+Justine,PERSON
+William,PERSON
+two,CARDINAL
+one,CARDINAL
+two,CARDINAL
+Louisa Biron,PERSON
+five years of age,DATE
+Victor,PERSON
+Geneva,GPE
+Miss Mansfield,PERSON
+Englishman,PERSON
+John Melbourne,PERSON
+Esq,GPE
+Manon,GPE
+M. Duvillard,PERSON
+last autumn,DATE
+Louis Manoir,PERSON
+Clerval,PERSON
+Geneva,GPE
+"Frenchwoman, Madame Tavernier",ORG
+one,CARDINAL
+Ten thousand,CARDINAL
+Henry,PERSON
+Elizabeth Lavenza,PERSON
+Geneva,GPE
+"March 18th, 17—.",DATE
+Elizabeth,PERSON
+One,CARDINAL
+first,ORDINAL
+Clerval,PERSON
+Henry,PERSON
+Clerval,PERSON
+M. Waldman,PERSON
+one,CARDINAL
+one,CARDINAL
+Clerval,PERSON
+M. Krempe,PERSON
+M. Waldman,PERSON
+M. Clerval,PERSON
+a few years ago,DATE
+Cornelius Agrippa,PERSON
+M. Frankenstein,PERSON
+M. Clerval,PERSON
+M. Krempe,PERSON
+Clerval,PERSON
+East,LOC
+Persian,NORP
+Arabic,LANGUAGE
+Sanskrit,GPE
+Greece,GPE
+Rome,GPE
+Summer,PERSON
+Geneva,GPE
+winter,DATE
+Clerval,PERSON
+winter,DATE
+the spring,DATE
+The month of May,DATE
+daily,DATE
+Henry,PERSON
+Ingolstadt,GPE
+Clerval,PERSON
+Clerval,PERSON
+a few years ago,DATE
+spring,DATE
+summer,DATE
+the preceding year,DATE
+Henry,PERSON
+Persian,NORP
+Arabic,NORP
+Sunday,DATE
+afternoon,TIME
+"Chapter 7
+
+
+
+
+
+",LAW
+Victor,PERSON
+first,ORDINAL
+the day,DATE
+Victor,PERSON
+William,PERSON
+Victor,PERSON
+Last Thursday,DATE
+May 7th,DATE
+two,CARDINAL
+Plainpalais,GPE
+evening,TIME
+William,PERSON
+Ernest,PERSON
+Ernest,PERSON
+William,PERSON
+night,TIME
+Elizabeth,PERSON
+night,TIME
+Elizabeth,PERSON
+About five,CARDINAL
+Elizabeth,PERSON
+first,ORDINAL
+William,PERSON
+William,PERSON
+Victor,PERSON
+Elizabeth,PERSON
+"Alas, Victor",ORG
+"Come, Victor",ORG
+Frankenstein,PERSON
+Geneva,WORK_OF_ART
+May 12th,DATE
+17—.,CARDINAL
+Clerval,PERSON
+first,ORDINAL
+Frankenstein,PERSON
+Henry,PERSON
+Geneva,GPE
+Henry,PERSON
+Clerval,PERSON
+William,PERSON
+one,CARDINAL
+Clerval,PERSON
+first,ORDINAL
+nearly six years,DATE
+One,CARDINAL
+a thousand,CARDINAL
+a thousand,CARDINAL
+two days,DATE
+Lausanne,GPE
+Geneva,GPE
+Jura,GPE
+Mont Blanc,ORG
+days,DATE
+one,CARDINAL
+hundredth,CARDINAL
+Geneva,GPE
+the night,TIME
+Secheron,GPE
+half,CARDINAL
+William,PERSON
+Plainpalais,GPE
+"Mont
+
+Blanc",ORG
+every minute,TIME
+Salêve,ORG
+Juras,PERSON
+Switzerland,GPE
+Belrive,NORP
+Copêt,ORG
+Jura,PERSON
+Môle,LOC
+William,PERSON
+Mont Salêve,ORG
+Plainpalais,GPE
+Two years,DATE
+the night,TIME
+first,ORDINAL
+first,ORDINAL
+first,ORDINAL
+midnight,TIME
+about five,CARDINAL
+Six years,DATE
+one,CARDINAL
+Ingolstadt,ORG
+Caroline Beaufort,ORG
+William,PERSON
+Ernest,PERSON
+Victor,PERSON
+three months ago,DATE
+Elizabeth,PERSON
+Ernest,PERSON
+Ernest,PERSON
+last night,TIME
+first,ORDINAL
+Elizabeth,PERSON
+Justine Moritz,PERSON
+Justine Moritz,PERSON
+Ernest,PERSON
+first,ORDINAL
+today,DATE
+William,PERSON
+Justine,PERSON
+several days,DATE
+the night,TIME
+Justine,PERSON
+Justine,PERSON
+Justine,PERSON
+Ernest,PERSON
+Victor,PERSON
+William,PERSON
+Justine,PERSON
+today,DATE
+Justine,PERSON
+one,CARDINAL
+Elizabeth,PERSON
+Time,ORG
+years,DATE
+Justine,PERSON
+Elizabeth,PERSON
+Dearest,LOC
+"Chapter 8
+
+
+
+
+
+",LAW
+a few sad hours,TIME
+eleven o’clock,TIME
+two,CARDINAL
+one,CARDINAL
+Justine,PERSON
+thousand,CARDINAL
+Justine,PERSON
+Justine,PERSON
+thousands,CARDINAL
+the night,TIME
+"about eight
+
+o’clock",TIME
+several days,DATE
+Elizabeth,PERSON
+an hour,TIME
+Justine,PERSON
+Elizabeth,PERSON
+Chêne,ORG
+Geneva,GPE
+about nine o’clock,TIME
+several hours,TIME
+Geneva,GPE
+several hours,TIME
+a few minutes,TIME
+William,PERSON
+one,CARDINAL
+many years,DATE
+Elizabeth,PERSON
+one,CARDINAL
+five,CARDINAL
+"nearly
+
+two years",DATE
+Frankenstein,PERSON
+Elizabeth,PERSON
+Justine,PERSON
+Elizabeth,PERSON
+"a
+
+minute",TIME
+Justine,PERSON
+Justine,PERSON
+Elizabeth,PERSON
+ten,CARDINAL
+one,CARDINAL
+Elizabeth,PERSON
+Justine,PERSON
+Justine,PERSON
+Elizabeth,PERSON
+Victor,PERSON
+Justine,PERSON
+Elizabeth,PERSON
+Justine,PERSON
+Elizabeth,PERSON
+Justine,PERSON
+an evil hour,TIME
+Justine,PERSON
+Justine,PERSON
+one,CARDINAL
+Justine,PERSON
+morrow,DATE
+Justine,PERSON
+Justine,PERSON
+Elizabeth,PERSON
+"more than
+
+half",DATE
+Elizabeth,PERSON
+several hours,TIME
+Justine,PERSON
+Elizabeth,PERSON
+Justine,PERSON
+Elizabeth,PERSON
+half,CARDINAL
+Farewell,PERSON
+Elizabeth,PERSON
+Justine,PERSON
+Elizabeth,PERSON
+Elizabeth,PERSON
+Ye,PERSON
+Frankenstein,PERSON
+kinsman,PERSON
+William,PERSON
+Justine,PERSON
+first,ORDINAL
+"Chapter 9
+
+
+
+
+
+Nothing",LAW
+Justine,PERSON
+first,ORDINAL
+Victor,PERSON
+daily,DATE
+first,ORDINAL
+Belrive,NORP
+Geneva,GPE
+the night,TIME
+many hours,TIME
+Elizabeth,PERSON
+daily,DATE
+"the
+
+Andes",ORG
+William,PERSON
+Justine,PERSON
+Elizabeth,PERSON
+first,ORDINAL
+Justine Moritz,PERSON
+Victor,PERSON
+thousands,CARDINAL
+William,PERSON
+Justine,PERSON
+Elizabeth,PERSON
+Dear Victor,ORG
+Alpine,GPE
+Chamounix,GPE
+Six years,DATE
+first,ORDINAL
+nearly two months,DATE
+Justine,PERSON
+Arve,PERSON
+Arve,PERSON
+Alps,LOC
+Pélissier,PRODUCT
+Chamounix,GPE
+Servox,GPE
+Mont Blanc,PERSON
+Mont Blanc,PERSON
+days,DATE
+Nature,WORK_OF_ART
+Chamounix,GPE
+Arve,PERSON
+Chapter 10,LAW
+Arveiron,ORG
+Nature,WORK_OF_ART
+last month,DATE
+night,TIME
+the day,DATE
+the next morning,TIME
+Montanvert,PERSON
+first,ORDINAL
+a thousand,CARDINAL
+winter,DATE
+one,CARDINAL
+one,CARDINAL
+the day,DATE
+Embrace,ORG
+yesterday,DATE
+morrow,DATE
+Nought,ORG
+nearly noon,TIME
+width,GPE
+nearly two hours,TIME
+Montanvert,PERSON
+Mont Blanc,PERSON
+first,ORDINAL
+one,CARDINAL
+Frankenstein,PERSON
+Adam,PERSON
+Frankenstein,PERSON
+many days,DATE
+only one,CARDINAL
+thousands,CARDINAL
+Frankenstein,PERSON
+first,ORDINAL
+Cursed,PERSON
+Relieve,PERSON
+first,ORDINAL
+Chapter 11,LAW
+Ingolstadt,GPE
+half,CARDINAL
+first,ORDINAL
+the night,TIME
+one,CARDINAL
+One day,DATE
+night,TIME
+first,ORDINAL
+night,TIME
+several hours,TIME
+three days,DATE
+the night,TIME
+one,CARDINAL
+about seven,CARDINAL
+Pandæmonium,ORG
+noon,TIME
+several hours,TIME
+One,CARDINAL
+one,CARDINAL
+One,CARDINAL
+the night,TIME
+first,ORDINAL
+that day,DATE
+about a quarter of an hour,DATE
+one,CARDINAL
+one,CARDINAL
+about an hour,TIME
+a few minutes,TIME
+two,CARDINAL
+One,CARDINAL
+the morning,TIME
+Chapter 12,LAW
+the day,DATE
+the night,TIME
+the next morning,TIME
+first,ORDINAL
+This day,DATE
+his leisure hours,TIME
+each day,DATE
+first,ORDINAL
+first,ORDINAL
+one,CARDINAL
+the winter,DATE
+two,CARDINAL
+the night,TIME
+each day,DATE
+several days,DATE
+first,ORDINAL
+the morning,TIME
+Agatha,ORG
+Felix,PERSON
+Agatha,PERSON
+Felix,ORG
+Felix,PERSON
+first,ORDINAL
+the day,DATE
+the frosty season,DATE
+Agatha,ORG
+first,ORDINAL
+first,ORDINAL
+first,ORDINAL
+Felix,PERSON
+daily,DATE
+each day,DATE
+noon,TIME
+the morning,TIME
+the day,DATE
+the night,TIME
+Felix,PERSON
+Felix,PERSON
+Agatha,ORG
+Agatha,GPE
+Felix,PERSON
+first,ORDINAL
+Chapter 13,LAW
+a thousand,CARDINAL
+thousand,CARDINAL
+one,CARDINAL
+Felix,PERSON
+Agatha,ORG
+Felix,ORG
+Felix,PERSON
+Felix,PERSON
+Arabian,NORP
+"the
+
+morning",TIME
+Arabian,NORP
+Agatha,PERSON
+Agatha,GPE
+Some hours,TIME
+about twenty,CARDINAL
+first,ORDINAL
+night,TIME
+Agatha,GPE
+Arabian,NORP
+Felix,PERSON
+Safie,ORG
+Felix,PERSON
+Agatha,ORG
+Arabian,NORP
+Agatha,GPE
+first,ORDINAL
+Agatha,ORG
+Safie,ORG
+The days,DATE
+Safie,ORG
+two months,DATE
+first,ORDINAL
+My days,DATE
+Arabian,NORP
+Felix,ORG
+Safie,ORG
+Volney,ORG
+Ruins,PERSON
+Empires,ORG
+Felix,PERSON
+Eastern,ORG
+Asiatics,LANGUAGE
+Romans,NORP
+Christianity,NORP
+American,NORP
+Safie,ORG
+one,CARDINAL
+one,CARDINAL
+Felix,ORG
+Arabian,NORP
+only one,CARDINAL
+Agatha,GPE
+Arabian,NORP
+Felix,PERSON
+one,CARDINAL
+half,CARDINAL
+Chapter 14,LAW
+De Lacey,PERSON
+France,GPE
+many years,DATE
+Agatha,ORG
+A few months,DATE
+Paris,GPE
+Safie,ORG
+Turkish,NORP
+Paris,GPE
+many years,DATE
+the very day,DATE
+Safie,ORG
+Paris,GPE
+Felix,ORG
+Muhammadan,GPE
+night,TIME
+Turk,PERSON
+Safie,ORG
+Turk,PERSON
+Felix,PERSON
+Felix,PERSON
+Felix,ORG
+French,LANGUAGE
+Felix,PERSON
+Agatha,GPE
+Safie,ORG
+a Christian,NORP
+Turks,NORP
+Safie,ORG
+Muhammad,PERSON
+Safie,ORG
+Asia,LOC
+Christian,NORP
+The day,DATE
+Turk,PERSON
+the night,TIME
+before morning,TIME
+Paris,GPE
+Felix,ORG
+Paris,GPE
+France,GPE
+"Mont
+
+Cenis",ORG
+Leghorn,GPE
+Turkish,NORP
+Safie,ORG
+Turk,PERSON
+deliverer,ORG
+Felix,PERSON
+Arabian,NORP
+Safie,ORG
+Turk,PERSON
+Christian,NORP
+Felix,PERSON
+Italian,NORP
+a thousand,CARDINAL
+Paris,GPE
+France,GPE
+deliverer,ORG
+Felix,PERSON
+De Lacey,PERSON
+Agatha,GPE
+Felix,ORG
+Turk,PERSON
+Felix,ORG
+Italy,GPE
+Safie,ORG
+Leghorn,ORG
+Arabian,NORP
+Paris,GPE
+De Lacey,PERSON
+Agatha,GPE
+five months,DATE
+Germany,GPE
+Turk,PERSON
+deliverer,ORG
+Italy,GPE
+Felix,PERSON
+Felix,PERSON
+first,ORDINAL
+Turk,PERSON
+Safie,ORG
+Arabian,NORP
+Leghorn,NORP
+Felix,PERSON
+Safie,ORG
+A few days,DATE
+Turk,PERSON
+"Leghorn
+
+",LOC
+French,NORP
+a few hours,TIME
+Leghorn,GPE
+Safie,ORG
+Turkey,GPE
+Italy,GPE
+Leghorn,GPE
+Turkey,GPE
+Germany,GPE
+about twenty,CARDINAL
+De Lacey,PERSON
+Safie,ORG
+Arabian,NORP
+Italian,NORP
+Safie,ORG
+Chapter 15,LAW
+the beginning of the month of August,DATE
+One night,TIME
+Werter,PERSON
+Plutarch’s Lives,PERSON
+first,ORDINAL
+Werter,PERSON
+Numa,PERSON
+Solon,ORG
+Lycurgus,PERSON
+Romulus,GPE
+Theseus,GPE
+first,ORDINAL
+Adam,PERSON
+Creator,PERSON
+Satan,GPE
+first,ORDINAL
+the four months,DATE
+Satan,GPE
+hours,TIME
+some months,DATE
+a few more months,DATE
+Safie,ORG
+Agatha,ORG
+every day,DATE
+a few months,DATE
+Paradise,LOC
+Adam’s,PERSON
+Creator,PERSON
+first,ORDINAL
+summer,DATE
+summer,DATE
+winter,DATE
+De Lacey,PERSON
+One day,DATE
+Safie,ORG
+Agatha,GPE
+Felix,ORG
+first,ORDINAL
+the hour,TIME
+a few minutes,TIME
+De Lacey,PERSON
+every minute,TIME
+French,NORP
+French,NORP
+Germans,NORP
+French,NORP
+many months,DATE
+daily,DATE
+first,ORDINAL
+the hour,TIME
+Felix,ORG
+Safie,ORG
+Agatha,PERSON
+Agatha,PERSON
+Safie,ORG
+Chapter 16,LAW
+Cursed,PERSON
+shrieks,DATE
+night,TIME
+that day,DATE
+hours,TIME
+De Lacey,PERSON
+the preceding day,DATE
+Felix,ORG
+That hour,TIME
+two,CARDINAL
+Felix,PERSON
+that morning,TIME
+three months,DATE
+some days,DATE
+Felix,PERSON
+a few minutes,TIME
+De Lacey,ORG
+the day,DATE
+first,ORDINAL
+De Lacey,PERSON
+Agatha,GPE
+Arabian,NORP
+Felix,PERSON
+Safie,ORG
+Geneva,GPE
+night,TIME
+Switzerland,GPE
+the day,DATE
+night,TIME
+One morning,TIME
+the day,DATE
+one,CARDINAL
+the first of spring,DATE
+Half,CARDINAL
+a few moments,TIME
+some weeks,DATE
+daily,DATE
+some weeks,DATE
+spring,DATE
+two months,DATE
+Geneva,GPE
+evening,TIME
+Jura,GPE
+Frankenstein,PERSON
+first,ORDINAL
+a thousand,CARDINAL
+a few moments,TIME
+Felix,PERSON
+one,CARDINAL
+some days,DATE
+Chapter 17,LAW
+the hour,TIME
+a hundred,CARDINAL
+one,CARDINAL
+one,CARDINAL
+South America,LOC
+Europe,LOC
+Depart,PERSON
+the whole day,DATE
+the day,DATE
+Morning,TIME
+Chamounix,GPE
+Geneva,GPE
+"Chapter 18
+
+
+
+
+
+Day",LAW
+week,DATE
+week,DATE
+Geneva,GPE
+several months,DATE
+English,NORP
+England,GPE
+first,ORDINAL
+yesterday,DATE
+Elizabeth,PERSON
+Elizabeth,PERSON
+Elizabeth,PERSON
+Victor,PERSON
+Elizabeth,PERSON
+England,GPE
+a thousand,CARDINAL
+England,GPE
+a few months,DATE
+most a year,DATE
+One,CARDINAL
+Elizabeth,PERSON
+Clerval,PERSON
+Strasburgh,PERSON
+"many
+
+hours",TIME
+Henry,PERSON
+England,GPE
+Elizabeth,PERSON
+one,CARDINAL
+that day,DATE
+Elizabeth,PERSON
+one,CARDINAL
+England,GPE
+September,DATE
+Elizabeth,PERSON
+Clerval,GPE
+thousand minute,TIME
+a thousand,CARDINAL
+some days,DATE
+Strasburgh,PERSON
+two days,DATE
+"a new
+
+day",DATE
+Frankenstein,PERSON
+evening,TIME
+Clerval,GPE
+Rhine,PERSON
+Strasburgh,PERSON
+Rotterdam,PERSON
+London,GPE
+Mannheim,GPE
+fifth,ORDINAL
+Strasburgh,PERSON
+Mainz,ORG
+Rhine,PERSON
+Mainz,PERSON
+Rhine,PERSON
+Henry,PERSON
+Lucerne,GPE
+Uri,PERSON
+La Valais,FAC
+the Pays de Vaud,ORG
+Victor,PERSON
+Switzerland,GPE
+half,CARDINAL
+Henry,PERSON
+Beyond Cologne,PERSON
+Holland,GPE
+a few days,DATE
+Rotterdam,PERSON
+England,GPE
+a clear morning,TIME
+the latter days of December,DATE
+first,ORDINAL
+Britain,GPE
+Tilbury Fort,LOC
+Spanish,NORP
+Armada,GPE
+Woolwich,PERSON
+Greenwich,GPE
+London,GPE
+St. Paul’s,GPE
+English,LANGUAGE
+Chapter 19,LAW
+London,GPE
+"several
+
+months",DATE
+Henry,PERSON
+William,PERSON
+Justine,PERSON
+Clerval,PERSON
+India,GPE
+European,NORP
+Britain,GPE
+some months,DATE
+London,GPE
+Scotland,GPE
+Geneva,GPE
+Perth,GPE
+Nature,WORK_OF_ART
+England,GPE
+the beginning of October,DATE
+February,DATE
+another month,DATE
+Edinburgh,GPE
+Windsor,GPE
+Oxford,GPE
+Cumberland,ORG
+the end of July,DATE
+Scotland,GPE
+London,GPE
+the 27th of March,DATE
+a few days,DATE
+Oxford,GPE
+more than a century and a half,DATE
+"Charles
+
+I.",PERSON
+Parliament,ORG
+Falkland,ORG
+Goring,PERSON
+days,DATE
+Isis,ORG
+my youthful days,DATE
+Oxford,ORG
+English,LANGUAGE
+Hampden,ORG
+Oxford,GPE
+Matlock,PERSON
+Switzerland,GPE
+Alps,LOC
+Servox,FAC
+Henry,PERSON
+Derby,ORG
+two months,DATE
+Cumberland,ORG
+Westmorland,PERSON
+Swiss,NORP
+Clerval,PERSON
+Switzerland,GPE
+Cumberland,ORG
+"Westmorland
+
+",ORG
+Scotch,NORP
+Switzerland,GPE
+a thousand,CARDINAL
+Elizabeth,PERSON
+Henry,PERSON
+Edinburgh,PERSON
+Oxford,ORG
+Edinburgh,GPE
+"Arthur’s
+
+Seat",ORG
+the Pentland Hills,GPE
+Edinburgh,GPE
+a week,DATE
+Coupar,ORG
+Tay,ORG
+Perth,GPE
+Clerval,PERSON
+Scotland,GPE
+two,CARDINAL
+Henry,PERSON
+Scotch,NORP
+Scotland,GPE
+one,CARDINAL
+five,CARDINAL
+gaunt,PERSON
+scraggy limbs,PERSON
+about five miles,QUANTITY
+three,CARDINAL
+one,CARDINAL
+two,CARDINAL
+the morning,TIME
+Switzerland,GPE
+first,ORDINAL
+several days,DATE
+first,ORDINAL
+Chapter 20,LAW
+one evening,TIME
+the night,TIME
+Three years before,DATE
+ten thousand,CARDINAL
+one,CARDINAL
+Europe,LOC
+one,CARDINAL
+first,ORDINAL
+fiendish,NORP
+first,ORDINAL
+Several hours,TIME
+a few minutes,TIME
+one,CARDINAL
+Switzerland,GPE
+Rhine,PERSON
+England,GPE
+Scotland,GPE
+The hour,TIME
+first,ORDINAL
+a thousand,CARDINAL
+that hour,TIME
+Elizabeth,PERSON
+first,ORDINAL
+many months,DATE
+noon,TIME
+the preceding night,TIME
+Geneva,GPE
+Clerval,GPE
+London,GPE
+Indian,NORP
+London,GPE
+Perth,GPE
+two days,DATE
+half,CARDINAL
+the night,TIME
+first,ORDINAL
+one,CARDINAL
+first,ORDINAL
+Between two and three,CARDINAL
+about four miles,QUANTITY
+one,CARDINAL
+Atlantic,LOC
+many hours,TIME
+Elizabeth,PERSON
+Clerval,GPE
+Some hours,TIME
+several hours,TIME
+English,LANGUAGE
+English,LANGUAGE
+Irish,NORP
+inn,PERSON
+Kirwin,PERSON
+Kirwin,PERSON
+Kirwin,PERSON
+last night,TIME
+a few moments,TIME
+Chapter 21,LAW
+About half a dozen,CARDINAL
+one,CARDINAL
+Daniel Nugent,PERSON
+"about
+
+two miles below",QUANTITY
+first,ORDINAL
+first,ORDINAL
+"about five and twenty
+
+years of age",CARDINAL
+first,ORDINAL
+Daniel Nugent,PERSON
+about an hour,TIME
+only one,CARDINAL
+Daniel,PERSON
+the night,TIME
+many hours,TIME
+Kirwin,PERSON
+this eventful night,TIME
+"Henry
+
+Clerval",FAC
+Henry,PERSON
+Two,CARDINAL
+Clerval,PERSON
+two months,DATE
+William,PERSON
+Justine,PERSON
+Clerval,GPE
+Kirwin,PERSON
+one day,DATE
+two months,DATE
+one,CARDINAL
+English,LANGUAGE
+first,ORDINAL
+first,ORDINAL
+Kirwin,PERSON
+One day,DATE
+one,CARDINAL
+Justine,PERSON
+Kirwin,PERSON
+French,NORP
+one,CARDINAL
+first,ORDINAL
+Kirwin,PERSON
+Kirwin,PERSON
+Geneva,GPE
+nearly two months,DATE
+a thousand,CARDINAL
+Kirwin,PERSON
+Clerval,PERSON
+Kirwin,PERSON
+Elizabeth,PERSON
+Ernest,PERSON
+Clerval,PERSON
+Henry,GPE
+Kirwin,PERSON
+Clerval,PERSON
+hours,TIME
+three months,DATE
+nearly a hundred miles,QUANTITY
+Kirwin,PERSON
+the hour,TIME
+two,CARDINAL
+Henry,PERSON
+first,ORDINAL
+Ingolstadt,ORG
+Geneva,GPE
+Elizabeth,PERSON
+Ernest,PERSON
+one,CARDINAL
+Geneva,GPE
+Ireland,GPE
+Havre-de-Grace,ORG
+Irish,NORP
+midnight,TIME
+Ireland,GPE
+Geneva,GPE
+Ireland,GPE
+Clerval,PERSON
+Geneva,GPE
+first,ORDINAL
+the present hour,TIME
+Chapter 22,LAW
+Paris,GPE
+Justine,PERSON
+Justine,PERSON
+William,PERSON
+Justine,PERSON
+Henry,PERSON
+thousand,CARDINAL
+Ireland,GPE
+A few days,DATE
+Paris,GPE
+Switzerland,GPE
+Elizabeth,PERSON
+Friend,ORG
+Paris,GPE
+Geneva,GPE
+This winter,DATE
+a year ago,DATE
+Elizabeth,PERSON
+Victor,PERSON
+Victor,PERSON
+several years,DATE
+Victor,PERSON
+tomorrow,DATE
+next day,DATE
+one,CARDINAL
+Elizabeth Lavenza,PERSON
+Geneva,GPE
+"May 18th, 17",DATE
+that night,TIME
+that night,TIME
+Elizabeth,PERSON
+Sweet,PERSON
+Elizabeth,PERSON
+a few months,DATE
+Clerval,PERSON
+a single hour,TIME
+Elizabeth,PERSON
+one,CARDINAL
+Elizabeth,PERSON
+the day,DATE
+about a week,DATE
+Elizabeth,PERSON
+Geneva,GPE
+Elizabeth,PERSON
+Elizabeth,PERSON
+Elizabeth,PERSON
+the day,DATE
+Victor,PERSON
+Elizabeth,PERSON
+ten days,DATE
+one,CARDINAL
+fiendish,NORP
+Elizabeth,PERSON
+Elizabeth,PERSON
+Austrian,NORP
+Como,ORG
+"Villa
+
+Lavenza",ORG
+our first days,DATE
+the day,DATE
+Elizabeth,PERSON
+the day,DATE
+the following day,DATE
+Elizabeth,PERSON
+that night,TIME
+Evian,ORG
+the following day,DATE
+The day,DATE
+Mont Blanc,ORG
+Jura,PERSON
+Elizabeth,PERSON
+Victor,PERSON
+Elizabeth,PERSON
+Mont Blanc,ORG
+Elizabeth,PERSON
+Alps,LOC
+Evian,ORG
+Chapter 23,LAW
+eight o’clock,TIME
+inn,PERSON
+the day,DATE
+a thousand,CARDINAL
+Elizabeth,PERSON
+Victor,PERSON
+this night,TIME
+this night,TIME
+an hour,TIME
+Elizabeth,PERSON
+half,CARDINAL
+inn,ORG
+Elizabeth,PERSON
+first,ORDINAL
+Elizabeth,PERSON
+several hours,TIME
+William,PERSON
+Justine,GPE
+Clerval,PERSON
+Ernest,PERSON
+Geneva,GPE
+night,TIME
+the day,DATE
+a few hours,TIME
+Elizabeth,PERSON
+the day before,DATE
+one,CARDINAL
+one,CARDINAL
+Geneva,GPE
+Ernest,PERSON
+Elizabeth,PERSON
+grey hairs,ORG
+a few days,DATE
+many months,DATE
+"about
+
+a month",DATE
+first,ORDINAL
+half,CARDINAL
+some months,DATE
+Alps,LOC
+one,CARDINAL
+Genevan,PERSON
+Chapter 24,LAW
+first,ORDINAL
+Geneva,GPE
+Geneva,GPE
+first,ORDINAL
+William,PERSON
+Elizabeth,PERSON
+the night,TIME
+first,ORDINAL
+many months,DATE
+Rhone,ORG
+Mediterranean,LOC
+night,TIME
+the Black Sea,LOC
+Tartary,GPE
+Russia,GPE
+first,ORDINAL
+the day,DATE
+Elizabeth,PERSON
+Clerval,PERSON
+night,TIME
+over”—these,NORP
+Elizabeth,PERSON
+One,CARDINAL
+Mediterranean,LOC
+Asia,LOC
+Some weeks,DATE
+first,ORDINAL
+one day,DATE
+two days,DATE
+the night,TIME
+winter,DATE
+one,CARDINAL
+the Frozen Ocean,LOC
+three weeks,DATE
+"an
+
+hour",TIME
+nearly two days,DATE
+"a few
+
+minutes",TIME
+Walton,PERSON
+William,PERSON
+Justine,PERSON
+Clerval,PERSON
+Elizabeth,PERSON
+Victor,PRODUCT
+Walton,PERSON
+August 26th,DATE
+17—.,CARDINAL
+Margaret,PERSON
+Felix,ORG
+Safie,ORG
+Frankenstein,PERSON
+Frankenstein,PERSON
+a week,DATE
+one,CARDINAL
+the days,DATE
+one,CARDINAL
+Behold,PERSON
+Walton,PERSON
+Clerval,PERSON
+Elizabeth,PERSON
+Elizabeth,PERSON
+Clerval,PERSON
+Sister,PERSON
+September 2d,DATE
+England,GPE
+Margaret,PERSON
+Years,DATE
+each day,DATE
+September 5th,DATE
+Frankenstein,PERSON
+daily,DATE
+This morning,TIME
+half,CARDINAL
+half,CARDINAL
+a dozen,CARDINAL
+Frankenstein,PERSON
+first,ORDINAL
+first,ORDINAL
+first,ORDINAL
+September 7th,DATE
+September 12th,DATE
+England,GPE
+England,GPE
+September 9th,DATE
+11th,ORDINAL
+Frankenstein,PERSON
+England,GPE
+Walton,PERSON
+these last days,DATE
+first,ORDINAL
+England,GPE
+this hour,TIME
+several years,DATE
+Walton,PERSON
+Seek,PERSON
+one,CARDINAL
+About half an hour,TIME
+Margaret,PERSON
+England,GPE
+midnight,TIME
+Frankenstein,PERSON
+uncouth,PERSON
+one,CARDINAL
+Frankenstein,PERSON
+first,ORDINAL
+Frankenstein,PERSON
+ten,CARDINAL
+Clerval,PERSON
+Clerval,PERSON
+Switzerland,GPE
+Frankenstein,PERSON
+Nay,PERSON
+first,ORDINAL
+Frankenstein,PERSON
+first,ORDINAL
+Frankenstein,PERSON
+the hours and,TIME
+Felix,PERSON
+Some years ago,DATE
+first,ORDINAL
+summer,DATE
+Frankenstein,PERSON
+thou,GPE
+Farewell,PERSON
+U.S.,GPE
+a United States,GPE
+Foundation,ORG
+"the United
+
+States",GPE
+"Project
+
+Gutenberg",ORG
+Gutenberg,PERSON
+"Project
+
+Gutenberg eBooks",ORG
+the United States,GPE
+eBooks,ORG
+U.S.,GPE
+"Project
+
+Gutenberg",WORK_OF_ART
+License,PERSON
+Section 1,LAW
+Project Gutenberg,ORG
+1.E.8,CARDINAL
+1.B.,CARDINAL
+Project Gutenberg,PERSON
+"Project
+
+Gutenberg",ORG
+Project Gutenberg,ORG
+1.C.,CARDINAL
+The Project Gutenberg Literary Archive Foundation,ORG
+"the
+
+Foundation",ORG
+Project Gutenberg,ORG
+"the United
+
+States",GPE
+United States,GPE
+the United States,GPE
+Project Gutenberg,PERSON
+Project Gutenberg,PRODUCT
+Project Gutenberg,ORG
+License,PERSON
+the United States,GPE
+Project Gutenberg,ORG
+Foundation,ORG
+the United States,GPE
+Project Gutenberg,PERSON
+1.E.1,CARDINAL
+Gutenberg,PERSON
+Project Gutenberg,WORK_OF_ART
+the United States,GPE
+the Project Gutenberg License,ORG
+the United States,GPE
+1.E.2,DATE
+Gutenberg,PERSON
+U.S.,GPE
+the United States,GPE
+"Project
+
+Gutenberg",WORK_OF_ART
+1.E.1,CARDINAL
+1.E.7,CARDINAL
+1.E.8,CARDINAL
+1.E.9,CARDINAL
+Gutenberg,PERSON
+1.E.1,CARDINAL
+1.E.7,DATE
+the Project Gutenberg,ORG
+License,PERSON
+1.E.4,DATE
+Gutenberg,PERSON
+Project Gutenberg,ORG
+1.E.5,DATE
+1.E.1,CARDINAL
+"the Project
+
+Gutenberg",ORG
+License,PERSON
+1.E.6,DATE
+Project Gutenberg,PERSON
+"Plain
+
+Vanilla ASCII",WORK_OF_ART
+Project Gutenberg,ORG
+License,PERSON
+1.E.1,DATE
+1.E.7,CARDINAL
+Project Gutenberg,PRODUCT
+1.E.8,CARDINAL
+1.E.9,CARDINAL
+1.E.8,CARDINAL
+Project Gutenberg,PRODUCT
+20%,PERCENT
+Project Gutenberg,ORG
+"the Project
+
+        Gutenberg Literary Archive Foundation",ORG
+60 days,DATE
+"the Project
+
+        Gutenberg Literary Archive Foundation",ORG
+Section 4,LAW
+"the Project Gutenberg
+
+        Literary Archive Foundation",ORG
+30 days,DATE
+Gutenberg,PERSON
+Project Gutenberg,ORG
+1.F.3,DATE
+90 days,DATE
+Project Gutenberg,ORG
+"Project
+
+Gutenberg",ORG
+the Project Gutenberg Literary Archive Foundation,ORG
+Foundation,ORG
+Section 3,LAW
+1.F.,MONEY
+1.F.1,CARDINAL
+Gutenberg,PERSON
+U.S.,GPE
+"the Project
+
+Gutenberg",ORG
+Project Gutenberg,PERSON
+transcription,CARDINAL
+1.F.2,DATE
+LIMITED WARRANTY,ORG
+1.F.3,DATE
+"the Project
+
+Gutenberg Literary Archive Foundation",ORG
+"the Project
+
+Gutenberg",ORG
+"Project
+
+Gutenberg",ORG
+BREACH OF WARRANTY OR BREACH OF CONTRACT EXCEPT THOSE,ORG
+1.F.3,CARDINAL
+DIRECT,ORG
+1.F.3,CARDINAL
+90 days,DATE
+second,ORDINAL
+second,ORDINAL
+1.F.4,CARDINAL
+1.F.3,DATE
+EXPRESS,ORG
+1.F.5,CARDINAL
+1.F.6,DATE
+Foundation,ORG
+Foundation,ORG
+Project Gutenberg,ORG
+Project Gutenberg,ORG
+Project Gutenberg,PRODUCT
+Project Gutenberg,PRODUCT
+Section 2,LAW
+Project Gutenberg,PERSON
+hundreds,CARDINAL
+Project Gutenberg,ORG
+2001,DATE
+"the Project
+
+Gutenberg Literary Archive Foundation",ORG
+Project Gutenberg,ORG
+"the Project Gutenberg Literary
+
+Archive Foundation",ORG
+3,CARDINAL
+Foundation,ORG
+Section 3,LAW
+the Project Gutenberg Literary Archive Foundation,ORG
+Literary Archive Foundation,ORG
+Mississippi,GPE
+"the Internal
+
+Revenue Service",ORG
+EIN,ORG
+64-6221541,CARDINAL
+"the Project Gutenberg Literary
+
+Archive Foundation",ORG
+U.S.,GPE
+Foundation,ORG
+809,CARDINAL
+North 1500 West,LOC
+Salt Lake City,GPE
+801,CARDINAL
+596-1887,DATE
+Foundation,ORG
+Section 4,LAW
+"the Project Gutenberg
+
+Literary Archive Foundation",ORG
+Project Gutenberg,PERSON
+"$1 to $5,000",MONEY
+IRS,ORG
+Foundation,ORG
+50,CARDINAL
+"the United
+
+States",GPE
+SEND,ORG
+the United States,GPE
+U.S.,GPE
+Section 5,LAW
+General Information,ORG
+Michael S. Hart,PERSON
+"the Project
+
+Gutenberg",ORG
+forty years,DATE
+Project Gutenberg,ORG
+eBooks,ORG
+Project Gutenberg,PERSON
+eBooks,ORG
+U.S.,GPE
+eBooks,ORG
+Project Gutenberg,ORG
+"the Project Gutenberg Literary
+
+Archive Foundation",ORG
+eBooks,ORG
+eBooks,ORG
